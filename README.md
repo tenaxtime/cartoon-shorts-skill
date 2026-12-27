@@ -3,7 +3,9 @@
 A free skill for Claude Code. Type one sentence, get a cartoon Short: Claude finds a strange true story, writes the script, builds every scene in Blender and joins the video.
 
 ## Download
-**[cartoon-shorts.zip](https://github.com/tenaxtime/cartoon-shorts-skill/releases/latest/download/cartoon-shorts.zip)** (2.2 MB). The zip holds the whole skill.
+**[cartoon-shorts.zip](https://github.com/tenaxtime/cartoon-shorts-skill/releases/latest/download/cartoon-shorts.zip)** (2.2 MB). The zip holds the whole skill. Click that link, not the green Code button.
+
+The same files are also in the [`cartoon-shorts`](cartoon-shorts) folder on this page, if you'd like to look before you download.
 
 ## Want it faster?
 This skill renders in Blender and a Short takes hours. My Cartoon Engine makes the same kind of Short in about 8 minutes, with no Blender. It's in my Skool: https://www.skool.com/tenax-ai-shorts-7802

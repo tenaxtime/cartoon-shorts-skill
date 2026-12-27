@@ -1,0 +1,2 @@
+All photos in this folder are from Poly Haven (polyhaven.com), licence CC0: free for anything, no credit needed.
+stone = grey_plaster_02, rock = rock_face_03, wood = old_planks_02, roof = roof_09, cobble = cobblestone_color, dirt = stony_dirt_path
